@@ -2,7 +2,8 @@
 # Handy Links
 
 * https://python-poetry.org/docs/
-* 
+* PyPI, https://pypi.org/
+* Test PyPI, https://test.pypi.org/
 
 # Related Projects
 
