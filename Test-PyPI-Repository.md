@@ -7,7 +7,7 @@ From StackOverflow, https://stackoverflow.com/questions/68882603/using-python-po
 ```sh
 poetry config repositories.test-pypi https://test.pypi.org/legacy/
 ```
-You can then create your token as you were doing previously:
+You can then add your token, which can be generated from your account settings page on [Test PyPI](https://test.pypi.org/manage/account/).
 
 ```sh
 poetry config pypi-token.test-pypi <your-token>
