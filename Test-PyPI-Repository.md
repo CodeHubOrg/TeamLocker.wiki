@@ -15,7 +15,7 @@ poetry config pypi-token.test-pypi <your-token>
 
 # Alternatively, use Environment Variables
 
-It is very unclear why /simple should work in this case. But experimentation suggests it is correct and also [this issue](https://github.com/python-poetry/poetry/issues/2210).
+It is very unclear why /simple should work in this case. But experimentation suggests it is correct and also [this issue] (https://github.com/python-poetry/poetry/issues/2210) seems to corroborate.
 
 ```
 POETRY_REPOSITORIES_TEST_PYPI_URL=https://test.pypi.org/simple
