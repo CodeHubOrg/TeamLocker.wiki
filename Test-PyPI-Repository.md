@@ -1,4 +1,4 @@
-# Publishing
+# Configuration
 
 From StackOverflow, https://stackoverflow.com/questions/68882603/using-python-poetry-to-publish-to-test-pypi-org:
 
@@ -13,9 +13,17 @@ You can then add your token, which can be generated from your account settings p
 poetry config pypi-token.test-pypi <your-token>
 ```
 
+# Publishing
+
 `https://test.pypi.org/legacy/` is the API endpoint for uploading packages. It's a bit hidden in the documentation but it is mentioned here that that is the URL you should use. Also note that the name succeeding the period in repositories. and pypi-token. is what needs to match which is why we have specified: repositories.test-pypi and pypi-token.test-pypi
 
+```
+poetry publish --repository test-pypi
+```
+
 # Consuming
+
+Note that the appropriate URL has path `.../simple`.
 
 Add to `pyproject.toml`:
 ```
