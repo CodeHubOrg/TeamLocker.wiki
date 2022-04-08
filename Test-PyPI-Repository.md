@@ -13,6 +13,15 @@ You can then add your token, which can be generated from your account settings p
 poetry config pypi-token.test-pypi <your-token>
 ```
 
+# Alternatively, use Environment Variables
+
+It is very unclear why /simple should work in this case. But experimentation suggests it is correct and also [this issue](https://github.com/python-poetry/poetry/issues/2210).
+
+```
+POETRY_REPOSITORIES_TEST_PYPI_URL=https://test.pypi.org/simple
+POETRY_PYPI_TOKEN_TEST_PYPI=<token>
+```
+
 # Publishing
 
 `https://test.pypi.org/legacy/` is the API endpoint for uploading packages. It's a bit hidden in the documentation but it is mentioned here that that is the URL you should use. Also note that the name succeeding the period in repositories. and pypi-token. is what needs to match which is why we have specified: repositories.test-pypi and pypi-token.test-pypi
