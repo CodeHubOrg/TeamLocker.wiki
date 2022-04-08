@@ -2,7 +2,7 @@
 
 From StackOverflow, https://stackoverflow.com/questions/68882603/using-python-poetry-to-publish-to-test-pypi-org:
 
-> I've successfully used tokens and poetry to upload to PyPI and TestPyPI. I believe you just need to change the TestPyPI URL you are configuring by appending /legacy/:
+> I've successfully used tokens and poetry to upload to PyPI and TestPyPI. I believe you just need to change the TestPyPI URL you are configuring by appending /legacy/ [Comment: I am not 100% sure about the trailing /]
 
 ```sh
 poetry config repositories.test-pypi https://test.pypi.org/legacy/
