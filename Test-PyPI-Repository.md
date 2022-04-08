@@ -2,7 +2,7 @@
 
 From StackOverflow, https://stackoverflow.com/questions/68882603/using-python-poetry-to-publish-to-test-pypi-org:
 
-> I've successfully used tokens and poetry to upload to PyPI and TestPyPI. I believe you just need to change the TestPyPI URL you are configuring by appending /legacy/ [Comment: I am not 100% sure about the trailing /]
+> I've successfully used tokens and poetry to upload to PyPI and TestPyPI. I believe you just need to change the TestPyPI URL you are configuring by appending `/legacy/`. N.B. The trailing slash is required.
 
 ```sh
 poetry config repositories.test-pypi https://test.pypi.org/legacy/
@@ -18,7 +18,7 @@ poetry config pypi-token.test-pypi <your-token>
 It is very unclear why /simple should work in this case. But experimentation suggests it is correct and also [this issue] (https://github.com/python-poetry/poetry/issues/2210) seems to corroborate.
 
 ```
-POETRY_REPOSITORIES_TEST_PYPI_URL=https://test.pypi.org/simple
+POETRY_REPOSITORIES_TEST_PYPI_URL=https://test.pypi.org/legacy/
 POETRY_PYPI_TOKEN_TEST_PYPI=<token>
 ```
 
